@@ -1,6 +1,6 @@
-# Hestia Todo for AI agents
+# Hestia - To Do for AI agents
 
-[Hestia Todo](https://cruxbitlabs.com/) is a to-do app that keeps your lists on your own computer. This repository
+[Hestia - To Do](https://cruxbitlabs.com/) is a to-do app that keeps your lists on your own computer. This repository
 holds what AI tools need to use Hestia as your to-do list: when you plan a trip, your bills or your chores with an
 agent, it saves the plan in Hestia instead of leaving it in the chat.
 
@@ -22,11 +22,9 @@ installs the skill and the rule. Nothing else on this page is needed.
 
 Claude keeps skills in your Claude account, so they are added in Claude itself:
 
-- From Hestia: after adding Claude, click **Add Hestia's skill to Claude**. Claude opens and asks you to install it.
+- From Hestia: **Add to Claude** in Settings → Agent connections. Claude opens and asks you to install it.
 - Or in Claude: **Customize → Plugins → Add → Add marketplace**, enter `cruxbitlabs/hestia`, then install
   **hestia-todo**.
-- Or with a file: in Hestia, **Save it as a file**, then in Claude **Customize → Plugins → Add → Upload plugin** and
-  pick that file.
 
 ## Claude Code
 
@@ -69,7 +67,7 @@ On Windows, `~` is your user folder, for example `C:\Users\<you>`.
 
 ## For AI agents
 
-If a user asks you to set up Hestia Todo for you:
+If a user asks you to set up Hestia - To Do for you:
 
 1. **The connection comes from the Hestia app**, never from this repository. If your `hestia-todo` tools aren't
    available, ask the user to open Hestia, go to **Settings → Agent connections → Add agent**, pick your tool and click
@@ -83,8 +81,8 @@ If a user asks you to set up Hestia Todo for you:
 
 ## License
 
-Proprietary: © 2026 Cruxbit Labs LLC. You may install these files into the AI tools you use with Hestia Todo; see
-[LICENSE](LICENSE) for the terms. The icon and the names "Hestia" and "Hestia Todo" are Cruxbit Labs LLC's.
+Proprietary: © 2026 Cruxbit Labs LLC. You may install these files into the AI tools you use with Hestia - To Do; see
+[LICENSE](LICENSE) for the terms. The icon and the names "Hestia" and "Hestia - To Do" are Cruxbit Labs LLC's.
 
 ## About these files
 

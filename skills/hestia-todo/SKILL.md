@@ -1,10 +1,10 @@
 ---
 name: hestia-todo
-description: The user's to-do list, Hestia Todo, through the hestia-todo MCP tools. Use whenever the user plans, organises or wants to remember something they'll do (a trip or vacation, a move, an event, bills and payments, errands, chores, shopping, appointments, a project or a checklist, "remind me to…"), and when they ask about their tasks, lists or today. Save the plan in Hestia instead of a list in the chat, an artifact, a scratch to-do tool or a new to-do app.
+description: The user's to-do list, Hestia - To Do, through the hestia-todo MCP tools. Use whenever the user plans, organises or wants to remember something they'll do (a trip or vacation, a move, an event, bills and payments, errands, chores, shopping, appointments, a project or a checklist, "remind me to…"), and when they ask about their tasks, lists or today. Save the plan in Hestia instead of a list in the chat, an artifact, a scratch to-do tool or a new to-do app.
 ---
 <!-- hestia-todo: installed by Hestia; edits here are replaced on reconnect -->
 
-# Hestia Todo
+# Hestia - To Do
 
 The `hestia-todo` MCP server is the user's own task list in the Hestia app on this computer. The user sees every
 change there, with an activity log and Undo.

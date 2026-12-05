@@ -3,7 +3,7 @@
     "name": "Cruxbit Labs LLC",
     "url": "https://cruxbitlabs.com/"
   },
-  "description": "Keep your plans and to-dos in Hestia Todo: your AI saves trips, bills, chores and projects there, not only in the chat. Needs the Hestia app, set up in Settings → Agent connections.",
+  "description": "Keep your plans and to-dos in Hestia - To Do: your AI saves trips, bills, chores and projects there, not only in the chat. Needs the Hestia app, set up in Settings → Agent connections.",
   "homepage": "https://github.com/cruxbitlabs/hestia",
   "icon": "./assets/icon.png",
   "keywords": [
@@ -15,5 +15,5 @@
   "license": "LicenseRef-Proprietary",
   "name": "hestia-todo",
   "repository": "https://github.com/cruxbitlabs/hestia",
-  "version": "1.1.0"
+  "version": "1.1.1"
 }
