@@ -18,6 +18,11 @@ In Hestia, open **Settings → Agent connections → Add agent**, pick **Claude*
 click **Add to …**. Hestia sets up the tool and its desktop app (Claude Desktop, the Codex app, Antigravity), and
 installs the skill and the rule. Nothing else on this page is needed.
 
+**Gemini:** pick Gemini for Gemini CLI or for Antigravity (the app, its IDE and the Antigravity CLI, `agy`); Hestia sets
+up whichever is there. Since June 2026 Gemini CLI serves only paid API keys and Code Assist licences, and Google moved
+everyone else to Antigravity. The Gemini app (gemini.google.com and its Windows, Mac and phone apps) can't connect to
+an app on your computer: its connectors must be public internet servers.
+
 ## The Claude app (Claude Desktop and claude.ai)
 
 Claude keeps skills in your Claude account, so they are added in Claude itself:
@@ -61,7 +66,7 @@ Or copy the folder and the rule by hand:
 | Codex (CLI and app) | `~/.agents/skills/` | add `rules/codex-AGENTS-section.md` at the end of `~/.codex/AGENTS.md` |
 | Gemini CLI | `~/.agents/skills/` | none needed: it reads Hestia's server instructions |
 | Grok Build | `~/.grok/skills/` | `rules/hestia-todo.md` into `~/.grok/rules/` |
-| Antigravity | — | `rules/antigravity/hestia-todo.md` into `~/.gemini/config/rules/` |
+| Antigravity (app, IDE and `agy`) | `~/.agents/skills/` | `rules/antigravity/hestia-todo.md` into `~/.gemini/config/rules/` |
 
 On Windows, `~` is your user folder, for example `C:\Users\<you>`.
 
