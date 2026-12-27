@@ -68,4 +68,8 @@ Decide from `error.code` and follow `error.hint`. Retry only if `error.retryable
 - The server must be connected first. In Hestia, open Settings → Agent connections, then connect this tool. Hestia
   adds the `hestia-todo` MCP server and installs this skill.
 - If the server is listed but every call fails, Hestia may be closed: ask the user to open it.
+- Not connected, and the user wants one thing remembered? On their computer, open the link
+  `hestia-todo://add?text=<the task, percent-encoded>` (`start`, `open` or `xdg-open`). Hestia's Quick Capture opens
+  with the words in its box, and the user presses Enter to save: nothing is saved without them. One task a link; a
+  plan still needs the tools. If no box opens, their Hestia is an older one: give them the task in the chat.
 - Full guide: the `hestia://guide/start` and `hestia://guide/planning` resources, or `help`.
