@@ -26,7 +26,8 @@ Hestia is where this user keeps their to-dos. Whenever they plan, organise or wa
 5. Bills, rent and subscriptions get a `recurrence`; `reminder_at` when the user asked to be reminded.
 6. Send `horizon` only when the user named the day ("today", "on Friday"). Left out, a dated task is a suggestion:
    the user sees it in Upcoming and, on its day, under Today, and adds it to their plan or not.
-7. Then tell the user in a line or two what you saved.
+7. Then tell the user in a line or two what you saved. On their computer, `hestia-todo://task/<id>` opens a task
+   in Hestia: offer it for the one that matters most.
 
 More in `help` with `{"topic": "planning"}`.
 
@@ -63,13 +64,32 @@ Decide from `error.code` and follow `error.hint`. Retry only if `error.retryable
   never put a list's contents in an invite. `from` on a task names whoever else changed it.
 - Over HTTP, a request must finish within 120 seconds. Send imports one at a time.
 
+## Links that open Hestia
+
+On the user's computer, a `hestia-todo://` link opens Hestia (`start`, `open` or `xdg-open`). Open one when the user
+asks, or offer it as a link they can click.
+
+- `hestia-todo://task/<id>` opens a task you saved or found.
+- `hestia-todo://action/today` opens Today. `new-task`, `new-list`, `capture-thoughts` and `start-focus` work the
+  same way.
+- `hestia-todo://add?text=<the task, percent-encoded>` opens Quick Capture with the words in its box. Add
+  `&url=<a web address>` and `&note=<a line about it>` and they go in the task's notes (Hestia 0.9.26 or later).
+  The user presses Enter to save: nothing is saved without them.
+
+## What the user can do in Hestia themselves
+
+- **Files with a task** (0.9.26): the user keeps files such as PDFs and pictures with a task. These tools don't
+  see or add files; say so when asked, and never say a file is attached.
+- **From other apps:** the Share menu on Windows, Mac, iPhone and iPad, and the Add to Hestia browser extension
+  where the user has it, turn a page or some chosen text into a task, with its address in the notes.
+- **Apple Shortcuts** (Mac, iPhone, iPad) has actions that add, find, change and complete tasks.
+
 ## If the tools aren't there
 
 - The server must be connected first. In Hestia, open Settings → Agent connections, then connect this tool. Hestia
   adds the `hestia-todo` MCP server and installs this skill.
 - If the server is listed but every call fails, Hestia may be closed: ask the user to open it.
-- Not connected, and the user wants one thing remembered? On their computer, open the link
-  `hestia-todo://add?text=<the task, percent-encoded>` (`start`, `open` or `xdg-open`). Hestia's Quick Capture opens
-  with the words in its box, and the user presses Enter to save: nothing is saved without them. One task a link; a
-  plan still needs the tools. If no box opens, their Hestia is an older one: give them the task in the chat.
+- Not connected, and the user wants one thing remembered? On their computer, open the `hestia-todo://add?text=…`
+  link above. One task a link; a plan still needs the tools. If no box opens, their Hestia is an older one: give
+  them the task in the chat.
 - Full guide: the `hestia://guide/start` and `hestia://guide/planning` resources, or `help`.
