@@ -11,7 +11,7 @@
       "description": "Keep your plans and to-dos in Hestia - To Do: your AI saves trips, bills, chores and projects there, not only in the chat. Needs the Hestia app, set up in Settings → Agent connections.",
       "name": "hestia-todo",
       "source": "./",
-      "version": "1.3.0"
+      "version": "1.4.0"
     }
   ]
 }
