@@ -31,5 +31,5 @@
   "name": "hestia-todo",
   "repository": "https://github.com/cruxbitlabs/hestia",
   "skills": "./skills/",
-  "version": "1.4.0"
+  "version": "1.5.0"
 }
